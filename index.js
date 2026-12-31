@@ -5,7 +5,7 @@ const app = express();
 const PORT = 8080;
 
 app.get("/", (req, res) => {
-  res.json({ msg: "Hello from Node server v2" });
+  res.json({ msg: "Hello from Node server v3" });
 });
 
 app.listen(PORT, () => {
